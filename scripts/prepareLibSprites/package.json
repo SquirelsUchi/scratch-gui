@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "scripts": {
+    "start": "node ./src/convertImages.js"
+  },
+  "dependencies": {
+    "canvas": "^3.2.3",
+    "playwright": "^1.64.0"
+  }
+}

@@ -1,0 +1,4 @@
+export const SCRATCH_WIDTH = 480;
+export const SCRATCH_HEIGHT = 360;
+export const SCRATCH_ASPECT_RATIO = SCRATCH_WIDTH / SCRATCH_HEIGHT;
+export const MAX_SAVES_ITERATIONS = 8;
